@@ -1,103 +1,100 @@
-import { Link } from 'react-router-dom'
+﻿import { Link } from 'react-router-dom'
+
+const partners = [
+  {
+    name: 'UNICEF',
+    description:
+      'UNICEF er vår langsiktige samarbeidspartner i arbeidet for utdanning i Malawi, og sikrer at midlene vi samler inn går direkte til prosjektet "Education for Malawi".',
+    logo: '/unicef.png',
+    website: 'https://www.unicef.no'
+  },
+  {
+    name: 'PwC',
+    description:
+      'PwC er samarbeidspartner for Aksjonuken og bidrar til å løfte innsamlingsaksjonen gjennom støtte, synlighet og engasjement rundt arbeidet vårt.',
+    logo: '/pwc.png',
+    website: 'https://www.pwc.no'
+  }
+]
 
 const Partners = () => {
-  const partners = [
-    {
-      name: 'UNICEF',
-      description: 'Samarbeid om globale utviklingsprosjekter og studentengasjement',
-      logo: '/unicef.png',
-      website: 'https://www.unicef.no'
-    },
-    {
-      name: 'PwC',
-      description: 'Samarbeid om karriereveiledning og praktiske muligheter for studenter',
-      logo: '/pwc.png',
-      website: 'https://www.pwc.no'
-    }
-  ]
-
   return (
     <div className="min-h-screen bg-white">
-      {/* Hero section */}
       <section className="relative bg-gradient-to-br from-gray-50 to-brand-50 py-20">
-        <div className="absolute inset-0 bg-black opacity-20"></div>
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="absolute inset-0 bg-black/20"></div>
+        <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="text-center">
-            <h1 className="text-4xl md:text-5xl font-bold text-gray-800 mb-6">
+            <h1 className="mb-6 text-4xl font-bold text-gray-800 md:text-5xl">
               Våre partnere
             </h1>
-            <p className="text-xl text-gray-700 max-w-3xl mx-auto">
-              Vi samarbeider med UNICEF og PwC for å styrke studentmiljøet ved NHH 
-              og skape verdifulle muligheter for våre studenter.
+            <p className="mx-auto max-w-3xl text-xl leading-8 text-gray-700">
+              Vi samarbeider med UNICEF og PwC for å styrke studentmiljøet ved NHH og
+              skape varige resultater for utdanning i Malawi.
             </p>
           </div>
         </div>
-        {/* Hero image */}
         <div className="absolute inset-0 -z-10">
-          <img 
-            src="/hero-partners.jpg" 
-            alt="Samarbeid mellom NHH studenter og bedrifter" 
-            className="w-full h-full object-cover"
+          <img
+            src="/IMG_6376.JPG"
+            alt="Samarbeid mellom studenter og partnere"
+            className="h-full w-full object-cover"
           />
         </div>
       </section>
 
-      {/* Partners grid */}
       <section className="py-20">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
-            {partners.map((partner, index) => (
-              <div key={index} className="card hover:shadow-md transition-shadow duration-200">
-                <div className="text-center">
-                  <div className="w-32 h-32 mx-auto mb-6 bg-gray-100 rounded-lg flex items-center justify-center">
-                    <img 
-                      src={partner.logo} 
-                      alt={`${partner.name} logo`}
-                      className="w-28 h-28 object-contain"
-                    />
-                  </div>
-                  <h3 className="text-lg font-semibold text-gray-900 mb-2">
-                    {partner.name}
-                  </h3>
-                  <p className="text-gray-600 text-sm mb-4">
-                    {partner.description}
-                  </p>
-                  <a 
-                    href={partner.website}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-brand-500 hover:text-brand-600 font-medium text-sm transition-colors duration-200"
-                  >
-                    Besøk nettside →
-                  </a>
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="mx-auto mb-12 max-w-4xl text-center">
+            <p className="text-lg leading-8 text-gray-600">
+              Samarbeidet med våre partnere gjør det mulig å videreføre både den
+              humanitære innsatsen og tradisjonene rundt Aksjonuken. De bidrar på ulike
+              måter, men med et felles mål om å styrke utdanningsmulighetene for barn i
+              Malawi.
+            </p>
+          </div>
+
+          <div className="mx-auto grid max-w-5xl grid-cols-1 gap-10 md:grid-cols-2">
+            {partners.map((partner) => (
+              <div
+                key={partner.name}
+                className="card text-center transition-shadow duration-200 hover:shadow-md"
+              >
+                <div className="mx-auto mb-8 flex h-56 w-full max-w-[20rem] items-center justify-center rounded-3xl bg-gray-100 px-6">
+                  <img
+                    src={partner.logo}
+                    alt={`${partner.name} logo`}
+                    className="max-h-28 w-full object-contain"
+                  />
                 </div>
+                <h3 className="mb-3 text-2xl font-semibold text-gray-900">{partner.name}</h3>
+                <p className="mb-6 leading-7 text-gray-600">{partner.description}</p>
+                <a
+                  href={partner.website}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-sm font-medium text-brand-500 transition-colors duration-200 hover:text-brand-600"
+                >
+                  Besøk nettside →
+                </a>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      {/* Thank you section */}
-      <section className="py-20 bg-gray-50">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-3xl font-bold text-gray-900 mb-6">
-            Takk til våre partnere
-          </h2>
-          <p className="text-xl text-gray-600 mb-8 max-w-3xl mx-auto">
-            Uten våre samarbeidspartnere hadde vi ikke kunnet gjort det vi gjør. 
-            Vi setter stor pris på deres støtte og samarbeid.
+      <section className="bg-gray-50 py-20">
+        <div className="mx-auto max-w-7xl px-4 text-center sm:px-6 lg:px-8">
+          <h2 className="mb-6 text-3xl font-bold text-gray-900">Takk til våre partnere</h2>
+          <p className="mx-auto mb-8 max-w-3xl text-xl leading-8 text-gray-600">
+            Uten våre samarbeidspartnere hadde vi ikke kunnet gjøre det vi gjør. Vi
+            setter stor pris på støtten som gjør det mulig for NHH Aid å samle inn
+            midler til målrettede utdanningsprosjekter i Malawi.
           </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link 
-              to="/kontakt" 
-              className="btn-primary"
-            >
+          <div className="flex flex-col justify-center gap-4 sm:flex-row">
+            <Link to="/kontakt" className="btn-primary">
               Bli samarbeidspartner
             </Link>
-            <Link 
-              to="/formal-samarbeid" 
-              className="btn-secondary"
-            >
+            <Link to="/formal-samarbeid" className="btn-secondary">
               Les mer om samarbeid
             </Link>
           </div>

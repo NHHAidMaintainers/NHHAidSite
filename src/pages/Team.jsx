@@ -1,76 +1,109 @@
-import { Link } from 'react-router-dom'
-
-const Team = () => {
+﻿const Team = () => {
   return (
     <div className="min-h-screen bg-white">
-      {/* Hero section */}
-      <section className="relative bg-gradient-to-br from-gray-50 to-brand-50 py-20">
-        <div className="absolute inset-0 bg-black opacity-20"></div>
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="relative min-h-[60vh] py-24 md:min-h-[65vh] md:py-28 lg:py-32">
+        <div className="absolute inset-0 bg-black/45"></div>
+        <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="text-center">
-            <h1 className="text-4xl md:text-5xl font-bold text-gray-800 mb-6">
+            <h1 className="mb-6 text-4xl font-bold text-white drop-shadow-lg md:text-5xl">
               Vårt team
             </h1>
-            <p className="text-xl text-gray-700 max-w-3xl mx-auto">
-              Møt de dedikerte menneskene som gjør NHHAid til det det er i dag.
+            <p className="mx-auto max-w-3xl text-xl leading-8 text-white drop-shadow-md">
+              Styret for 2025 består av leder og seksjonsledere. Sammen er vi en
+              ambisiøs og målrettet gjeng på åtte studenter som ønsker å gjøre vårt beste
+              for å hjelpe dem som trenger det mest og videreføre det imponerende arbeidet
+              til NHH Aid.
             </p>
           </div>
         </div>
-        {/* Hero image */}
         <div className="absolute inset-0 -z-10">
           <img
-            src="/about-hero.jpg"
-            alt="NHHAid team samlet"
-            className="w-full h-full object-cover"
+            src="/IMG_6401.JPG"
+            alt="NHH Aid-teamet samlet"
+            className="h-full w-full object-cover"
           />
         </div>
       </section>
 
-      {/* Leadership section */}
-      <section className="py-20 bg-white">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-10">
-            <h2 className="text-3xl font-bold text-gray-900 mb-3">Lederskap 2025</h2>
-            <p className="text-lg text-gray-600">Vårt lederteam</p>
+      <section className="bg-brand-50 py-16">
+        <div className="mx-auto max-w-7xl px-4 leading-8 text-gray-700 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 gap-12 lg:grid-cols-2 lg:items-start">
+            <div>
+              <h2 className="mb-4 text-3xl font-bold text-gray-900">Et team på 52 studenter</h2>
+              <p>
+                Hver seksjon består også av flere funksjonærer, og i alt består NHH Aid
+                av 52 engasjerte studenter. Sammen står vi for planlegging,
+                gjennomføring og oppfølging av arbeidet som gjør at organisasjonen kan
+                samle inn betydelige beløp til UNICEF år etter år.
+              </p>
+              <p className="mt-4">
+                Årets gjeng fullførte Aksjonuken 2025 med suksess. I starten av 2026 var
+                styret i Malawi sammen med UNICEF for å besøke skolene NHH Aid samler inn
+                penger til. Besøket ga oss verdifull innsikt i prosjektet vi støtter, og
+                minnet oss om hvorfor arbeidet betyr så mye.
+              </p>
+            </div>
+            <div>
+              <h3 className="mb-4 text-2xl font-semibold text-gray-900">Vårt ansvar</h3>
+              <p>
+                Intensjonen med vervet er å forvalte både tradisjonen og ansvaret som
+                følger med NHH Aid. Vi arbeider for å kombinere studentengasjement med
+                solid prosjektforankring, slik at støtten til Malawi får størst mulig
+                effekt og at organisasjonen fortsetter å være en viktig del av
+                studentmiljøet ved NHH.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-white py-20">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <div className="mb-10 text-center">
+            <h2 className="mb-3 text-3xl font-bold text-gray-900">Styret 2025</h2>
+            <p className="text-lg text-gray-600">
+              Leder og seksjonsledere som leder NHH Aid gjennom året.
+            </p>
           </div>
 
           <figure className="mb-4">
-            <div className="relative rounded-2xl overflow-hidden shadow-xl border border-gray-100 bg-gray-50">
+            <div className="overflow-hidden rounded-2xl border border-gray-100 bg-gray-50 shadow-xl">
               <img
                 src="/teamLeaders.jpg"
-                alt="Lederskap i NHHAid"
-                className="w-full h-auto object-contain"
-                style={{ maxHeight: '800px' }}
+                alt="Styret i NHH Aid 2025"
+                className="h-auto w-full object-cover"
                 loading="eager"
                 decoding="async"
               />
             </div>
-            <figcaption className="text-center text-sm text-gray-600 mt-3 px-4">
-              Fredrik Elsebutangen, Theodor Rivrud Godvik, Fredrik Espedal Jensen, Ane Øvrelid Solås, Julia Hegg, Kristian Elias Anke Koppang, Marthine Strømnes, Peder Klevjer Aasebø Thats from top left to right
+            <figcaption className="mt-3 px-4 text-center text-sm text-gray-600">
+              Fredrik Elsebutangen, Theodor Rivrud Godvik, Fredrik Espedal Jensen, Ane
+              Øvrelid Solås, Julia Hegg, Kristian Elias Anke Koppang, Marthine Strømnes,
+              Peder Klevjer Aasebø
             </figcaption>
           </figure>
         </div>
       </section>
 
-      {/* Team photo section */}
-      <section className="py-20 bg-gray-50">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-10">
-            <h2 className="text-3xl font-bold text-gray-900 mb-3">Resten av teamet 2025</h2>
-            <p className="text-lg text-gray-600">Våre dedikerte teammedlemmer</p>
+      <section className="bg-gray-50 py-20">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <div className="mb-10 text-center">
+            <h2 className="mb-3 text-3xl font-bold text-gray-900">Hele gjengen 2025</h2>
+            <p className="text-lg text-gray-600">
+              Funksjonærer og styre utgjør sammen årets NHH Aid-lag.
+            </p>
           </div>
 
-          <figure className="bg-white rounded-2xl shadow-lg overflow-hidden border border-gray-100">
+          <figure className="overflow-hidden rounded-2xl border border-gray-100 bg-white shadow-lg">
             <img
               src="/teamPhoto.jpg"
-              alt="NHHAid team"
-              className="w-full h-auto object-contain bg-gray-50"
-              style={{ maxHeight: '800px' }}
+              alt="Hele NHH Aid-teamet"
+              className="h-auto w-full object-cover bg-gray-50"
               loading="eager"
               decoding="async"
             />
             <figcaption className="p-4 text-center text-sm text-gray-600">
-              NHHAid – resten av teamet
+              NHH Aid 2025
             </figcaption>
           </figure>
         </div>
