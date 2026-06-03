@@ -121,10 +121,10 @@ const About = () => {
                 Ta kontakt
               </Link>
               <Link
-                to="/aksjonuken"
+                to="/aksjonsuken"
                 className="rounded-lg border-2 border-white px-8 py-3 font-medium text-white transition-colors duration-200 hover:bg-white hover:text-brand-500 focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-brand-500"
               >
-                Se Aksjonuken
+                Se Aksjonsuken
               </Link>
             </div>
           </div>

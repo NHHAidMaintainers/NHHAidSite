@@ -25,13 +25,12 @@ const Hero = () => {
           </p>
           <p className="mx-auto mb-10 max-w-3xl text-base leading-8 text-white/95 md:text-xl">
             NHH Aid samler inn midler til UNICEF og prosjektet "Education for Malawi".
-            Gjennom frivillighet, Aksjonuken og samarbeid på tvers av studentmiljøet
-            jobber vi for at flere barn i Malawi skal få tilgang til skole og et trygt
-            læringsmiljø.
+            Gjennom samarbeid på tvers av studentmiljøet og næringsliv, jobber vi for at
+            flere barn i Malawi skal få tilgang til skole og et trygt læringsmiljø.
           </p>
           <div className="flex flex-col justify-center gap-4 sm:flex-row">
-            <Link to="/aksjonuken" className="btn-primary px-8 py-4 text-lg">
-              Se Aksjonuken
+            <Link to="/aksjonsuken" className="btn-primary px-8 py-4 text-lg">
+              Se Aksjonsuken
             </Link>
             <Link to="/om-oss" className="btn-secondary px-8 py-4 text-lg">
               Les mer om oss

@@ -37,7 +37,7 @@ const Home = () => {
                 mulig effekt i prosjektet vi støtter.
               </p>
               <p>
-                Aksjonuken er det mest synlige høydepunktet i løpet av året, men arbeidet
+                Aksjonsuken er det mest synlige høydepunktet i løpet av året, men arbeidet
                 til NHH Aid er helårlig. Gjennom arrangementer, samarbeid og et bredt
                 studentengasjement viderefører vi en tradisjon som har preget NHH i flere
                 tiår.
@@ -49,7 +49,7 @@ const Home = () => {
               <div className="space-y-5 leading-7 text-gray-600">
                 <p>
                   Vil du vite mer om organisasjonen, prosjektet i Malawi eller hvordan
-                  Aksjonuken fungerer i praksis?
+                  Aksjonsuken fungerer i praksis?
                 </p>
                 <div className="space-y-3">
                   <Link
@@ -65,10 +65,10 @@ const Home = () => {
                     Formål og samarbeid
                   </Link>
                   <Link
-                    to="/aksjonuken"
+                    to="/aksjonsuken"
                     className="block rounded-xl border border-gray-200 bg-white px-5 py-4 font-medium text-gray-900 transition-colors duration-200 hover:border-brand-300 hover:text-brand-600"
                   >
-                    Aksjonuken og Internaften
+                    Aksjonsuken og Internaften
                   </Link>
                 </div>
               </div>
@@ -111,7 +111,7 @@ const Home = () => {
                 to="/team"
                 className="rounded-lg border-2 border-white px-8 py-3 font-medium text-white transition-colors duration-200 hover:bg-white hover:text-brand-500 focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-brand-500"
               >
-                Møt teamet
+                Møt studentene
               </Link>
             </div>
           </div>

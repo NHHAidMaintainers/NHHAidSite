@@ -10,8 +10,8 @@ const Navbar = () => {
     { name: 'Om oss', href: '/om-oss' },
     { name: 'Formål', href: '/formal-samarbeid' },
     { name: 'Partnere', href: '/partnere' },
-    { name: 'Team', href: '/team' },
-    { name: 'Aksjonuken', href: '/aksjonuken' },
+    { name: 'Studentene', href: '/team' },
+    { name: 'Aksjonsuken', href: '/aksjonsuken' },
     { name: 'Kontakt', href: '/kontakt' },
   ]
 

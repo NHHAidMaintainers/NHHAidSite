@@ -77,7 +77,7 @@ src/
 │   ├── About.jsx       # Om oss
 │   ├── Partners.jsx    # Partnere
 │   ├── FormalSamarbeid.jsx # Formål & samarbeid
-│   ├── Aksjonuken.jsx  # Aksjonuken
+│   ├── Aksjonsuken.jsx # Aksjonsuken
 │   └── Kontakt.jsx     # Kontakt
 ├── App.jsx             # Hovedkomponent
 ├── main.jsx           # App-oppstart
@@ -101,7 +101,7 @@ public/
 
 - **Tekster**: Rediger filene i `src/pages/` for å endre innhold
 - **Partnere**: Oppdater `src/pages/Partners.jsx` med ekte partnerlogoer
-- **Aksjonuken**: Oppdater `src/pages/Aksjonuken.jsx` med ekte program
+- **Aksjonsuken**: Oppdater `src/pages/Aksjonsuken.jsx` med ekte program
 - **Kontakt**: Endre kontaktinformasjon i `src/pages/Kontakt.jsx`
 
 ### SEO
@@ -113,7 +113,7 @@ public/
 
 - [ ] Bytt logo og fargepalett når profil er klar
 - [ ] Legg inn ekte partnerlogoer og lenker
-- [ ] Oppdater program og dato for Aksjonuken
+- [ ] Oppdater program og dato for Aksjonsuken
 - [ ] Vurder Netlify/Vercel form i stedet for mailto
 - [ ] Skriv personvern og ev. informasjonskapsler (lenke i footer)
 

@@ -1,12 +1,20 @@
 ﻿const Team = () => {
   return (
     <div className="min-h-screen bg-white">
-      <section className="relative min-h-[60vh] py-24 md:min-h-[65vh] md:py-28 lg:py-32">
+      <section
+        className="relative min-h-[60vh] py-24 md:min-h-[65vh] md:py-28 lg:py-32"
+        style={{
+          backgroundImage: 'url("/Team bilde.JPG")',
+          backgroundSize: 'cover',
+          backgroundPosition: 'center',
+          backgroundRepeat: 'no-repeat'
+        }}
+      >
         <div className="absolute inset-0 bg-black/45"></div>
         <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <h1 className="mb-6 text-4xl font-bold text-white drop-shadow-lg md:text-5xl">
-              Vårt team
+              Studentene
             </h1>
             <p className="mx-auto max-w-3xl text-xl leading-8 text-white drop-shadow-md">
               Styret for 2025 består av leder og seksjonsledere. Sammen er vi en
@@ -15,13 +23,6 @@
               til NHH Aid.
             </p>
           </div>
-        </div>
-        <div className="absolute inset-0 -z-10">
-          <img
-            src="/IMG_6401.JPG"
-            alt="NHH Aid-teamet samlet"
-            className="h-full w-full object-cover"
-          />
         </div>
       </section>
 
@@ -37,10 +38,10 @@
                 samle inn betydelige beløp til UNICEF år etter år.
               </p>
               <p className="mt-4">
-                Årets gjeng fullførte Aksjonuken 2025 med suksess. I starten av 2026 var
-                styret i Malawi sammen med UNICEF for å besøke skolene NHH Aid samler inn
-                penger til. Besøket ga oss verdifull innsikt i prosjektet vi støtter, og
-                minnet oss om hvorfor arbeidet betyr så mye.
+                Hvert år reiser styret i NHH Aid sammen med UNICEF til Malawi for å
+                besøke prosjektene og lokalsamfunnene som støtten går til. Gjennom møter
+                med elever, lærere og familier får vi et unikt innblikk i hvordan
+                arbeidet skaper konkrete muligheter og varige endringer.
               </p>
             </div>
             <div>
@@ -88,9 +89,9 @@
       <section className="bg-gray-50 py-20">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="mb-10 text-center">
-            <h2 className="mb-3 text-3xl font-bold text-gray-900">Hele gjengen 2025</h2>
+            <h2 className="mb-3 text-3xl font-bold text-gray-900">Aksjonsukestyret 2025</h2>
             <p className="text-lg text-gray-600">
-              Funksjonærer og styre utgjør sammen årets NHH Aid-lag.
+              Funksjonærer og styre utgjør sammen årets Aksjonsukestyre.
             </p>
           </div>
 

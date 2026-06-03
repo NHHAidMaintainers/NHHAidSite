@@ -57,10 +57,11 @@ const FormalSamarbeid = () => {
           <div className="rounded-3xl border border-gray-200 bg-gray-50 p-10">
             <h3 className="mb-4 text-2xl font-semibold text-gray-900">Vårt løfte</h3>
             <p className="leading-8">
-              Siden pengene vi samler inn går uavkortet til UNICEF, tilfaller alle
-              driftskostnader Studentforeningen ved Norges Handelshøyskole. Det betyr at
-              støtten fra studenter, samarbeidspartnere og givere går direkte til
-              prosjektet, og ikke til administrasjon.
+              Alle driftskostnader NHH Aid har tilfaller Studentforeningen ved NHH. Alle
+              pengene vi samler inn går derimot uavkortet til UNICEF sitt
+              utdanningsprosjekt i Malawi. Det betyr at støtten fra studenter,
+              samarbeidspartnere og givere går direkte til prosjektet, og ikke til
+              administrasjon.
             </p>
           </div>
 

@@ -31,8 +31,7 @@ const Footer = () => {
           <div>
             <h3 className="text-lg font-bold text-white mb-4">Kontakt</h3>
             <div className="space-y-2 text-gray-300">
-                      <p>E-post: infonhhaid@gmail.com</p>
-              <p>Telefon: +47 123 45 678</p>
+              <p>E-post: leder@nhhaid.no</p>
               <p>Adresse: Helleveien 30, 5045 Bergen</p>
             </div>
           </div>
@@ -67,10 +66,10 @@ const Footer = () => {
               </li>
               <li>
                 <Link 
-                  to="/aksjonuken" 
+                  to="/aksjonsuken" 
                   className="text-gray-300 hover:text-white transition-colors duration-200"
                 >
-                  Aksjonuken
+                  Aksjonsuken
                 </Link>
               </li>
               <li>
@@ -78,7 +77,7 @@ const Footer = () => {
                   to="/team" 
                   className="text-gray-300 hover:text-white transition-colors duration-200"
                 >
-                  Team
+                  Studentene
                 </Link>
               </li>
               <li>

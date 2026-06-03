@@ -7,7 +7,7 @@ import About from './pages/About'
 import Partners from './pages/Partners'
 import FormalSamarbeid from './pages/FormalSamarbeid'
 import Team from './pages/Team'
-import Aksjonuken from './pages/Aksjonuken'
+import Aksjonsuken from './pages/Aksjonsuken'
 import Kontakt from './pages/Kontakt'
 
 function App() {
@@ -22,7 +22,7 @@ function App() {
             <Route path="/partnere" element={<Partners />} />
             <Route path="/formal-samarbeid" element={<FormalSamarbeid />} />
             <Route path="/team" element={<Team />} />
-            <Route path="/aksjonuken" element={<Aksjonuken />} />
+            <Route path="/aksjonsuken" element={<Aksjonsuken />} />
             <Route path="/kontakt" element={<Kontakt />} />
           </Routes>
         </main>

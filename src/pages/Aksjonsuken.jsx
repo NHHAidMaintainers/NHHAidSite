@@ -1,65 +1,30 @@
-﻿import { Link } from 'react-router-dom'
-
 const eventImages = [
   {
-    src: '/IMG_6376.JPG',
-    alt: 'Deltakere under arrangement i Aksjonuken'
+    src: '/BS9A9991.jpg',
+    alt: 'Deltakere under arrangement i Aksjonsuken'
   },
   {
-    src: '/IMG_6400.JPG',
+    src: '/Ballongslipp (AU).jpg',
     alt: 'Studenter samlet til innsamlingsaktivitet'
   },
   {
-    src: '/IMG_6388.jpg',
+    src: '/Løp (AU).jpg',
     alt: 'Stemningsbilde fra arrangement i regi av NHH Aid'
   }
 ]
 
 const internaftenImages = [
   {
-    src: '/IMG_6396.JPG',
+    src: '/Internaften 1.jpg',
     alt: 'Scenebilde fra Internaften'
   },
   {
-    src: '/IMG_6401.JPG',
+    src: '/internaften 2.jpg',
     alt: 'Publikum og frivillige under Internaften'
   }
 ]
 
-const program = [
-  {
-    day: 'Mandag',
-    date: '15. september',
-    activities: ['KICK OFF I BED1 - kl. 14.00', 'CASINONIGHT - kl. 18.00']
-  },
-  {
-    day: 'Tirsdag',
-    date: '16. september',
-    activities: ['BEER MILE - kl. 12.00']
-  },
-  {
-    day: 'Onsdag',
-    date: '17. september',
-    activities: ['PwC BALLONGSLIPP - kl. 12.00', 'PUB QUIZ - kl. 18.00']
-  },
-  {
-    day: 'Torsdag',
-    date: '18. september',
-    activities: ['LØP FOR MALAWI + STRAVA - kl. 12.00']
-  },
-  {
-    day: 'Fredag',
-    date: '19. september',
-    activities: ['BILLETTSLIPP - kl. 10.00', 'KANONBALL-TURNERING - kl. 12.00']
-  },
-  {
-    day: 'Lørdag',
-    date: '20. september',
-    activities: ['INTERNAFTEN']
-  }
-]
-
-const Aksjonuken = () => {
+const Aksjonsuken = () => {
   return (
     <div className="min-h-screen bg-white">
       <section
@@ -75,11 +40,11 @@ const Aksjonuken = () => {
         <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <h1 className="mb-6 text-4xl font-bold text-white drop-shadow-lg md:text-5xl">
-              Aksjonuken 2025
+              Aksjonsuken 2025
             </h1>
             <p className="mx-auto max-w-3xl text-xl leading-8 text-white drop-shadow-md">
               Vår årlige aksjonsuke for å samle inn midler til utdanning for barn i
-              Malawi. Aksjonuken 2025 går fra 15. til 20. september og samler hele NHH
+              Malawi. Aksjonsuken 2025 gikk fra 15. til 20. september og samlet hele NHH
               rundt et felles mål.
             </p>
           </div>
@@ -89,19 +54,19 @@ const Aksjonuken = () => {
       <section className="bg-white py-16">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="text-center">
-            <h2 className="mb-4 text-3xl font-bold text-gray-900">Aksjonuken</h2>
+            <h2 className="mb-4 text-3xl font-bold text-gray-900">Aksjonsuken</h2>
             <p className="mx-auto max-w-3xl text-lg leading-8 text-gray-600">
               Hvert år arrangerer førstekullistene ved Norges Handelshøyskole en
               innsamlingsaksjon i regi av NHH Aid til støtte for UNICEF Norges
-              humanitære arbeid. Aksjonuken er et samarbeid med PwC og har de siste
-              årene samlet inn rundt en million kroner i året, som går uavkortet til
-              UNICEF-prosjektet «Education for Malawi».
+              humanitære arbeid. Aksjonsuken har de siste årene samlet inn rundt en
+              million kroner i året, som går uavkortet til UNICEF-prosjektet «Education
+              for Malawi».
             </p>
             <p className="mx-auto mt-4 max-w-3xl text-lg leading-8 text-gray-600">
               Pengene samles inn gjennom en hel uke med forskjellige arrangementer og
-              aktiviteter, både internt på skolen og rundt omkring i Bergen by. Hvert
-              førsteårskull på skolen har som mål å samle inn mest mulig til det viktige
-              arbeidet i Malawi og samtidig slå alle rekordene fra tidligere aksjonsuker.
+              aktiviteter, både internt på skolen og rundt omkring i Bergen by. Hvert år
+              har studentene som mål å samle inn mest mulig til det viktige arbeidet i
+              Malawi og samtidig slå alle rekordene fra tidligere aksjonsuker.
             </p>
           </div>
         </div>
@@ -156,30 +121,6 @@ const Aksjonuken = () => {
         </div>
       </section>
 
-      <section className="py-20">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <h2 className="mb-12 text-center text-3xl font-bold text-gray-900">Ukesprogram</h2>
-          <div className="space-y-8">
-            {program.map((day) => (
-              <div key={day.day} className="card">
-                <div className="mb-4 flex flex-col md:flex-row md:items-center md:justify-between">
-                  <h3 className="text-xl font-semibold text-gray-900">{day.day}</h3>
-                  <span className="font-medium text-brand-600">{day.date}</span>
-                </div>
-                <div className="space-y-2">
-                  {day.activities.map((activity) => (
-                    <div key={activity} className="flex items-start">
-                      <div className="mr-3 mt-2 h-2 w-2 flex-shrink-0 rounded-full bg-brand-600"></div>
-                      <p className="text-gray-700">{activity}</p>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
       <section className="bg-gray-50 py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mb-10 text-center">
@@ -196,8 +137,11 @@ const Aksjonuken = () => {
               aksjonsuke.
             </p>
             <p className="mx-auto mt-4 max-w-4xl text-lg leading-8 text-gray-600">
-              Et av høydepunktene er auksjonen, der de høyeste donasjonene kan stikke av
-              med en rekke spennende pakker. Vi gleder oss til å se deg der.
+              Gjennom støtte fra studenter og næringsliv settes det sammen en rekke
+              attraktive pakker og opplevelser som auksjoneres bort under arrangementet.
+              Alle inntektene fra auksjonen går uavkortet videre til Education for
+              Malawi og bidrar direkte til arbeidet for bedre utdanning og muligheter for
+              barn og unge i Malawi.
             </p>
           </div>
           <div className="grid gap-6 md:grid-cols-2">
@@ -214,32 +158,8 @@ const Aksjonuken = () => {
           </div>
         </div>
       </section>
-
-      <section className="bg-brand-500 py-20">
-        <div className="mx-auto max-w-7xl px-4 text-center sm:px-6 lg:px-8">
-          <h2 className="mb-6 text-3xl font-bold text-white">Meld deg som frivillig</h2>
-          <p className="mx-auto mb-8 max-w-2xl text-xl text-brand-100">
-            Bli med oss i å arrangere Aksjonuken 2025 og bidra til utdanning for barn i
-            Malawi.
-          </p>
-          <div className="flex flex-col justify-center gap-4 sm:flex-row">
-            <Link
-              to="/kontakt"
-              className="rounded-lg bg-white px-8 py-3 font-medium text-brand-500 transition-colors duration-200 hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-brand-500"
-            >
-              Meld deg som frivillig
-            </Link>
-            <Link
-              to="/om-oss"
-              className="rounded-lg border-2 border-white px-8 py-3 font-medium text-white transition-colors duration-200 hover:bg-white hover:text-brand-500 focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-brand-500"
-            >
-              Les mer om oss
-            </Link>
-          </div>
-        </div>
-      </section>
     </div>
   )
 }
 
-export default Aksjonuken
+export default Aksjonsuken
